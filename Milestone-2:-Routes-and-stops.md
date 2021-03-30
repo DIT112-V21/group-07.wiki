@@ -1,1 +1,1 @@
-[Milestone 2: Routes and stops](https:  github.com DIT112 V21 group 07 milestone 2)
+[Milestone 2: Routes and stops](https:github.com DIT112 V21 group 07 milestone 2)

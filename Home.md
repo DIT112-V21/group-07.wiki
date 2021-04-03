@@ -1,3 +1,11 @@
-##Welcome to the Pathfinder's Wiki
+# **Welcome to the Pathfinder's Wiki**
+## Introduction
+The purpose of the PathFinder smart vehicle is to maintain the map of its surrounding based on a variety of sensors situated in different parts of the vehicle. Sensors assist to detect nearby vehicles/obstacles to prevent a collision. The app helps the user to control the vehicle autonomously or manually.
 
-Check out our current [milestones](https://github.com/DIT112-V21/group-07/wiki/Milestones)
+Note: Additional features might be added during the progress.
+## Milestones
+* [Avoiding obstacles](https://github.com/DIT112-V21/group-07/milestone/1)
+* [Setting routes with vehicle stops](https://github.com/DIT112-V21/group-07/milestone/2)
+* [Coding the vehicle to be autonomous](https://github.com/DIT112-V21/group-07/milestone/3)
+* [User interface](https://github.com/DIT112-V21/group-07/milestone/4)
+

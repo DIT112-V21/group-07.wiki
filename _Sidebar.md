@@ -1,3 +1,4 @@
+* [Home](https://github.com/DIT112-V21/group-07/wiki)
 * [Milestones details](https://github.com/DIT112-V21/group-07/milestones)
     * [Avoiding obstacles](https://github.com/DIT112-V21/group-07/milestone/1)
     * [Setting routes with vehicle stops](https://github.com/DIT112-V21/group-07/milestone/2)

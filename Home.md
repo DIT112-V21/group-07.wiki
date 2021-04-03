@@ -2,7 +2,7 @@
 ## Introduction
 The purpose of the PathFinder smart vehicle is to maintain the map of its surrounding based on a variety of sensors situated in different parts of the vehicle. Sensors assist to detect nearby vehicles/obstacles to prevent a collision. The app helps the user to control the vehicle autonomously or manually.
 
-* Developers
+* Developers;
   * Alexandre Rancati-Palmer
   * Bassam Eldesouki
   * Christopher Axt

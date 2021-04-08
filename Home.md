@@ -27,3 +27,4 @@ The purpose of the PathFinder smart vehicle is to maintain the map of its surrou
 
 ## Documentation
 **NOTE:** The documentation during the progress will be added once they are available. 👍 
+[link for the Agenda] (https://docs.google.com/document/d/11kp52vC0hqy6v9WgBNvDHZPXttQH2KieUwM2rPVaeow/edit)

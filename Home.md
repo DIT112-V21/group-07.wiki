@@ -16,6 +16,7 @@ The purpose of the PathFinder smart vehicle is to maintain the map of its surrou
 * [Setting routes with vehicle stops](https://github.com/DIT112-V21/group-07/milestone/2)
 * [Coding the vehicle to be autonomous](https://github.com/DIT112-V21/group-07/milestone/3)
 * [User interface](https://github.com/DIT112-V21/group-07/milestone/4)
+* [CI implementation](https://github.com/DIT112-V21/group-07/milestone/5)
 
 ## Contributor's resources
 * [Arduino Wiki](https://www.arduino.cc/reference/en/)

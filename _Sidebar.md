@@ -1,4 +1,5 @@
 * [Home](https://github.com/DIT112-V21/group-07/wiki)
+* [Project Charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)
 * [Milestones details](https://github.com/DIT112-V21/group-07/milestones)
     * [Avoiding obstacles](https://github.com/DIT112-V21/group-07/milestone/1)
     * [Setting routes with vehicle stops](https://github.com/DIT112-V21/group-07/milestone/2)

@@ -6,6 +6,6 @@
    * [Coding the vehicle to be autonomous](https://github.com/DIT112-V21/group-07/milestone/3)
    * [User interface](https://github.com/DIT112-V21/group-07/milestone/4)
    * [CI implementation](https://github.com/DIT112-V21/group-07/milestone/5)
-   * [Passenger UI](https://github.com/DIT112-V21/group-07/milestone/6)
+   * [Passenger](https://github.com/DIT112-V21/group-07/milestone/6)
    * [Improved driver control in the UI](https://github.com/DIT112-V21/group-07/milestone/7)
    * [Camera optionality](https://github.com/DIT112-V21/group-07/milestone/8)

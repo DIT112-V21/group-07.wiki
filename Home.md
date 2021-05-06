@@ -12,14 +12,13 @@ The purpose of the PathFinder smart vehicle is to maintain the map of its surrou
 
 **NOTE:** Additional features might be added to the project/smart-car during the progress. Modification in documentation and Github, in general, will be fulfilled.
 ## Milestones
-* [Driving assistance](https://github.com/DIT112-V21/group-07/milestone/1)
-* [Automated behaviour of the vehicle](https://github.com/DIT112-V21/group-07/milestone/2)
-* [Coding the vehicle to be autonomous](https://github.com/DIT112-V21/group-07/milestone/3)
-* [User interface](https://github.com/DIT112-V21/group-07/milestone/4)
-* [CI implementation](https://github.com/DIT112-V21/group-07/milestone/5)
-* [Passenger](https://github.com/DIT112-V21/group-07/milestone/6)
-* [Improved driver control in the UI](https://github.com/DIT112-V21/group-07/milestone/7)
-* [Camera optionality](https://github.com/DIT112-V21/group-07/milestone/8)
+* [Driver Assistance](https://github.com/DIT112-V21/group-07/milestone/1)
+* [Driver Functionalities](https://github.com/DIT112-V21/group-07/milestone/7)
+* [Passenger Functionalities](https://github.com/DIT112-V21/group-07/milestone/6)
+* [Video Stream](https://github.com/DIT112-V21/group-07/milestone/8)
+* [MQTT](https://github.com/DIT112-V21/group-07/milestone/10)
+* [Continuous Integration](https://github.com/DIT112-V21/group-07/milestone/5)
+* [Unit Testing](https://github.com/DIT112-V21/group-07/milestone/9)
 
 ## Contributor's resources
 * [Arduino Wiki](https://www.arduino.cc/reference/en/)

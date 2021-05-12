@@ -51,6 +51,7 @@ From the 22/03/2021 to the 6/06/2021
 ## What will not be part of the project: 
 - Modifying the emulator environment
 - Other OS (mobile or desktop) will not be supported
+- Database to save user's information
 
 ## Project Constraints:
 

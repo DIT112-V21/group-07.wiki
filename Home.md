@@ -14,7 +14,7 @@ The purpose of the PathFinder smart vehicle is to offer to public transportation
 * [Video Stream](https://github.com/DIT112-V21/group-07/milestone/8)
 * [MQTT](https://github.com/DIT112-V21/group-07/milestone/10)
 * [Continuous Integration](https://github.com/DIT112-V21/group-07/milestone/5)
-* [Vehicle maneuver & speed](https://github.com/DIT112-V21/group-07/milestone/3)
+* [Vehicle Maneuver & Speed](https://github.com/DIT112-V21/group-07/milestone/3)
 **NOTE:** More additional resources during the progress will be added once we know them. 💯 
 ***
 ## Documentation
@@ -23,12 +23,12 @@ The purpose of the PathFinder smart vehicle is to offer to public transportation
 ***
 ## Contributor's resources
 * [Arduino Wiki](https://www.arduino.cc/reference/en/)
-* [Smart-car Shiled](https://github.com/platisd/smartcar_shield)
+* [Smart-car Shield](https://github.com/platisd/smartcar_shield)
 * [C++ Wiki](https://en.cppreference.com/w/cpp)
 * [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 * [Instrumented & unit testing Android](https://developer.android.com/training/testing/unit-testing)
 * [Arduino Unit testing](https://www.arduino.cc/reference/en/libraries/aunit/)
-   * [Platformio](https://docs.platformio.org/en/stable/plus/unit-testing.html#test-types)
+   * [PlatformIO](https://docs.platformio.org/en/stable/plus/unit-testing.html#test-types)
 ***
 ## Contributors
 * Alexandre Rancati-Palmer

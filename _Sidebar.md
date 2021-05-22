@@ -1,6 +1,6 @@
 * [Home](https://github.com/DIT112-V21/group-07/wiki)
 * [Project Charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)
-* [Interface relaxing design])https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)
+* [Interface relaxing design](https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)
 * [Milestones details](https://github.com/DIT112-V21/group-07/milestones)
   * [Driver Assistance](https://github.com/DIT112-V21/group-07/milestone/1)
   * [Driver Functionalities](https://github.com/DIT112-V21/group-07/milestone/7)

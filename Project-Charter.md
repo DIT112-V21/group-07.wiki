@@ -1,7 +1,14 @@
 # Generalities:
 ## Project Description:
 
-The purpose of the PathFinder smart vehicle is to maintain the map of its surroundings based on a variety of sensors situated in different parts of the vehicle. Sensors assist to detect nearby vehicles/obstacles to prevent a collision. The app helps the user to control the vehicle autonomously or manually.
+The purpose of the PathFinder smart vehicle is to offer to public transportation companies and their client a digitalised experience. We aim to do so by offering:
+- to drivers:
+  - the possibility to control the vehicle from their phone and remotely 
+  - driving assitance features through sensors
+- to passengers:
+  -  interaction with the bus directly through their phone. 
+
+Sensors assist to detect nearby vehicles/obstacles to prevent a collision. The app helps the user to control the vehicle remotely or by being in the vehicle.
 
 ## Project Goals:
 

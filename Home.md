@@ -5,13 +5,6 @@
 The purpose of the PathFinder smart vehicle is to offer to public transportation companies and their client a digitalized experience. We aim to do so by offering:
 - to drivers the possibility to control the vehicle from their phone and remotely 
 - to passenger's interaction with the bus directly through their phone. 
-* Contributors
-  * Alexandre Rancati-Palmer
-  * Bassam Eldesouki
-  * Christopher Axt
-  * Ediz Genc
-  * Gianmarco Iachella
-  * Julia Van Kirk
 ***
 **NOTE:** Additional features might be added to the project/smart-car during the progress. Modification in documentation and Github, in general, will be fulfilled.
 ## Milestones
@@ -22,6 +15,11 @@ The purpose of the PathFinder smart vehicle is to offer to public transportation
 * [MQTT](https://github.com/DIT112-V21/group-07/milestone/10)
 * [Continuous Integration](https://github.com/DIT112-V21/group-07/milestone/5)
 * [Vehicle maneuver & speed](https://github.com/DIT112-V21/group-07/milestone/3)
+**NOTE:** More additional resources during the progress will be added once we know them. 💯 
+***
+## Documentation
+* [Interface reflexion design](https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)
+* [Project charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)
 ***
 ## Contributor's resources
 * [Arduino Wiki](https://www.arduino.cc/reference/en/)
@@ -32,8 +30,11 @@ The purpose of the PathFinder smart vehicle is to offer to public transportation
 * [Arduino Unit testing](https://www.arduino.cc/reference/en/libraries/aunit/)
    * [Platformio](https://docs.platformio.org/en/stable/plus/unit-testing.html#test-types)
 ***
-**NOTE:** More additional resources during the progress will be added once we know them. 💯 
+## Contributors
+* Alexandre Rancati-Palmer
+* Bassam Eldesouki
+* Christopher Axt
+* Ediz Genc
+* Gianmarco Iachella
+* Julia Van Kirk
 ***
-## Documentation
-* [Interface reflexion design](https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)
-* [Project charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)

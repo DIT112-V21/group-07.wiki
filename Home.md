@@ -27,9 +27,11 @@ The purpose of the PathFinder smart vehicle is to offer to public transportation
 * [Smart-car Shiled](https://github.com/platisd/smartcar_shield)
 * [C++ Wiki](https://en.cppreference.com/w/cpp)
 * [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+* [Instrumented & unit testing Android](https://developer.android.com/training/testing/unit-testing)
 
 **NOTE:** More additional resources during the progress will be added once we know them. 💯 
 
 ## Documentation
-**NOTE:** The documentation during the progress will be added once they are available. 👍 
-* ...
+
+* [Interface reflexion design](https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)
+* [Project charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)

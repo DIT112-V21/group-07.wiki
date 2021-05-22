@@ -1,6 +1,8 @@
 # **Welcome to the Pathfinder's Wiki**
 ## Introduction
-The purpose of the PathFinder smart vehicle is to offer bus company and their client a digitalised experience through offering drivers the possibility to control the vehicle from their phone and remotely as well as offering passengers interaction with the bus directly through their phone. 
+The purpose of the PathFinder smart vehicle is to offer to public transportation companies and their client a digitalised experience. We aim to do so by offering:
+- to drivers the possibility to control the vehicle from their phone and remotely 
+- to passengers interaction with the bus directly through their phone. 
 
 * Contributors
   * Alexandre Rancati-Palmer

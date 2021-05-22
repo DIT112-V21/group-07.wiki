@@ -18,7 +18,7 @@ The purpose of the PathFinder smart vehicle is to offer to public transportation
 **NOTE:** More additional resources during the progress will be added once we know them. 💯 
 ***
 ## Documentation
-* [Interface reflexion design](https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)
+* [User Interface Wireframe](https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)
 * [Project charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)
 ***
 ## Contributor's resources

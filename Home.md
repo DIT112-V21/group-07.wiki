@@ -28,6 +28,8 @@ The purpose of the PathFinder smart vehicle is to offer to public transportation
 * [C++ Wiki](https://en.cppreference.com/w/cpp)
 * [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 * [Instrumented & unit testing Android](https://developer.android.com/training/testing/unit-testing)
+* [Arduino Unit testing](https://www.arduino.cc/reference/en/libraries/aunit/)
+   * [Platformio](https://docs.platformio.org/en/stable/plus/unit-testing.html#test-types)
 
 **NOTE:** More additional resources during the progress will be added once we know them. 💯 
 

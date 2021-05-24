@@ -15,6 +15,7 @@ The purpose of the PathFinder smart vehicle is to offer to public transportation
 * [MQTT](https://github.com/DIT112-V21/group-07/milestone/10)
 * [Continuous Integration](https://github.com/DIT112-V21/group-07/milestone/5)
 * [Vehicle Maneuver & Speed](https://github.com/DIT112-V21/group-07/milestone/3)
+***
 **NOTE:** More additional resources during the progress will be added once we know them. 💯 
 ***
 ## Documentation

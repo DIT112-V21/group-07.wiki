@@ -1,5 +1,5 @@
 # User Manual Index
-- [User type selection](https://github.com/DIT112-V21/group-07/wiki/_new#user-type-selection)
+- [User type selection](https://github.com/DIT112-V21/group-07/wiki/User-Manual#user-type-selection)
 - [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/_new#driver-login-page)
 
 ## User type selection

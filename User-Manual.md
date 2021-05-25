@@ -93,4 +93,4 @@ Please refer to [this video](https://youtu.be/uvOtUZEdgik) for a live example.
 
 ### Slow down smoothly
 
-The vehicle’s speed will decrease comfortably when approaching an obstacle. The vehicle will reach a full stop if there is no input from the driver, to avoid collision.
+The vehicle’s speed will decrease comfortably when approaching an obstacle (within 250cm in the emulator). The vehicle will reach a full stop if there is no input from the driver, to avoid collision.

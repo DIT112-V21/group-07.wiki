@@ -23,6 +23,7 @@ Please refer to the [user manual](https://github.com/DIT112-V21/group-07/wiki/Us
 ## Documentation
 * [User Interface Wireframe](https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)
 * [Project charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)
+* [User manual](https://github.com/DIT112-V21/group-07/wiki/User-Manual)
 ***
 ## Contributor's resources
 * [Arduino Wiki](https://www.arduino.cc/reference/en/)

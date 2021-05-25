@@ -60,5 +60,27 @@ Press the button shown above to enable cruise control. The vehicle will maintain
 To disable cruise control, simply press the button again. The thumbstick functions will go back to speed and steering control.
 ***
 
+### Next stop button
 
+![Next stop button](https://zupimages.net/up/21/21/vwd0.png)
+
+Press the next stop button has two purposes
+- display the next stop to the driver
+- send the next stop to the passenger following that bus line
+
+### Bus line information
+
+![Bus line info bar](https://zupimages.net/up/21/21/f50l.png)
+
+This part of the screen displays all information regarding the bus line. 
+
+The driver will find there, the bus line, the next stop as well as a button to display all stops for the line. 
+When the journey begins, the driver is invited to press that button to display and send the first stop. 
+That stop will then replace the instruction "Press Next stop to start" and will be displayed there. 
+
+Pressing the "STOP LIST" button will display all the stops for that line. 
+
+When the line arrives at its end of line, the driver is notified and invited to press the "Next stop" button to reverse the line and continue on the opposite direction. 
+
+Please refer to the video below for an example. 
 

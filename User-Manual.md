@@ -1,6 +1,8 @@
 # User Manual Index
 - [User type selection](https://github.com/DIT112-V21/group-07/wiki/User-Manual#user-type-selection)
 - [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-login-page)
+- [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
+- [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
 
 ## User type selection
 

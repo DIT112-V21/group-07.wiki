@@ -12,7 +12,7 @@ Sensors assist to detect nearby vehicles/obstacles to prevent a collision. The a
 
 ## Project Goals:
 
-To deliver a software that allows the user to drive the vehicle via an application. The vehicle will interact with the environment and be able to follow manual and automatic instructions.
+To deliver a software that allows the user (driver or passenger) to interact with the vehicle via an application. The vehicle will interact with the environment and be able to follow manual and automatic instructions.
 
 ## Project Objectives:
 - Decrease the likelihood of accidents involving the vehicle by developing smart driving features
@@ -33,10 +33,9 @@ To deliver a software that allows the user to drive the vehicle via an applicati
 ## Summary of Milestone Schedule:
 Please refer to the [Milestones' page](https://github.com/DIT112-V21/group-07/milestones)
 
-
 ## Project Start and End date:
 
-From the 22/03/2021 to the 6/06/2021
+From 22/03/2021 to 6/06/2021
 
 ## Project Team Members
 - Christopher Axt
@@ -66,7 +65,7 @@ From the 22/03/2021 to the 6/06/2021
 - The SmartCar in the emulator cannot be modified with other components than the one supported by the emulator.
 - The back end development is using the SmartCar library.
 - Code sketches in c++ (language used by the SmartCar library). 
-- The communication between the application and the SmartCar have to use a mqtt protocol
+- The communication between the application and the SmartCar have to use a MQTT protocol
 - Use GitHub as the development platform 
 - Use GitHub’s features for documentation
 
@@ -74,5 +73,5 @@ From the 22/03/2021 to the 6/06/2021
 
 - User has an android device
 - User is technologically proficient enough to use app functionalities (e.g., login)
-- User understands english (for the manual and the app) 
+- User understands English (for the manual and the app) 
 - The SmartCar in the emulator is behaving like a real SmartCar beside the documented differences (physics and gyroscope for instance)

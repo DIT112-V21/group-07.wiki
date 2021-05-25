@@ -13,10 +13,31 @@ On this page, the user is invited to select the type of user they are:
 Choosing one type of user will redirect them towards the corresponding interface
 ***
 
-# Driver's login page
+## Driver's login page
 
 ![Driver's login page](https://zupimages.net/up/21/21/smsm.png)
 
 When choosing the driver profile, users will be invited to enter their credentials provided by the company. 
-Only registered username and password allows a driver to access the dashboard. 
+Only registered username and password allows a driver to access the dashboard.
+***
+
+## Limit speed
+
+![Limit speed button](https://zupimages.net/up/21/21/0l28.png)
+
+Drag the seek bar to set a speed limit for the vehicle. The thumbstick sensibility related to speed control will adjust accordingly.
+
+**Note**: when the seek bar is set to 0, the vehicle will be prevented from moving.
+***
+
+## Cruise control
+
+![Cruise control button](https://zupimages.net/up/21/21/dt70.png)
+
+Press the button shown above to enable cruise control. The vehicle will maintain the speed specified in the seek bar, and the thumbstick will function only for steering.
+
+To disable cruise control, simply press the button again. The thumbstick functions will go back to speed and steering control.
+***
+
+
 

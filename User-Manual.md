@@ -1,8 +1,9 @@
 # User Manual Index
 - [User type selection](https://github.com/DIT112-V21/group-07/wiki/User-Manual#user-type-selection)
 - [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-login-page)
-- [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
-- [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
+- [Driver's Dashboard](https://zupimages.net/up/21/21/d4st.png)
+  - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
+  - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
 
 ## User type selection
 
@@ -22,8 +23,9 @@ Choosing one type of user will redirect them towards the corresponding interface
 When choosing the driver profile, users will be invited to enter their credentials provided by the company. 
 Only registered username and password allows a driver to access the dashboard.
 ***
+## Driver's dashboard
 
-## Limit speed
+### Limit speed
 
 ![Limit speed button](https://zupimages.net/up/21/21/0l28.png)
 
@@ -32,7 +34,7 @@ Drag the seek bar to set a speed limit for the vehicle. The thumbstick sensibili
 **Note**: when the seek bar is set to 0, the vehicle will be prevented from moving.
 ***
 
-## Cruise control
+### Cruise control
 
 ![Cruise control button](https://zupimages.net/up/21/21/dt70.png)
 

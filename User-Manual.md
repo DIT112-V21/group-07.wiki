@@ -6,6 +6,8 @@
   - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
   - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
   - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
+- [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
+  - [Slow down smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)
 
 ## User type selection
 
@@ -86,3 +88,9 @@ When the line arrives at its end of line, the driver is notified and invited to 
 
 Please refer to [this video](https://youtu.be/uvOtUZEdgik) for a live example. 
 ***
+
+## Vehicle automated behaviour
+
+### Slow down smoothly
+
+The vehicle’s speed will decrease comfortably when approaching an obstacle. The vehicle will reach a full stop if there is no input from the driver, to avoid collision.

@@ -5,6 +5,7 @@
   - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
   - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
   - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
+  - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
 
 ## User type selection
 

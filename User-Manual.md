@@ -37,6 +37,7 @@ Here they can:
 - park the vehicle
 - use speed limiter 
 - use cruise control
+- use the camera allowing to steer the vehicle remotely 
 
 Please refer to the documentation below for more details about these different features
 ***

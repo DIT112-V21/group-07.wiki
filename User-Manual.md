@@ -62,7 +62,7 @@ To disable cruise control, simply press the button again. The thumbstick functio
 
 ### Next stop button
 
-![Next stop button](https://zupimages.net/viewer.php?id=21/21/vwd0.png)
+![Next stop button](https://zupimages.net/up/21/21/vwd0.png)
 
 Press the next stop button has two purposes
 - display the next stop to the driver

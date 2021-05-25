@@ -4,6 +4,7 @@
 - [Driver's Dashboard](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-dashboard)
   - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
   - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
+  - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
 
 ## User type selection
 

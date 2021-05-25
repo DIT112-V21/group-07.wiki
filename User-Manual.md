@@ -1,7 +1,7 @@
 # User Manual Index
 - [User type selection](https://github.com/DIT112-V21/group-07/wiki/User-Manual#user-type-selection)
 - [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-login-page)
-- [Driver's Dashboard](https://zupimages.net/up/21/21/d4st.png)
+- [Driver's Dashboard]()
   - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
   - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
 
@@ -24,6 +24,22 @@ When choosing the driver profile, users will be invited to enter their credentia
 Only registered username and password allows a driver to access the dashboard.
 ***
 ## Driver's dashboard
+
+![Driver's dashboard](https://zupimages.net/up/21/21/d4st.png)
+
+After login in, the drivers gets access to the dashboard.
+Here they can:
+- control the vehicle with the joystick (angle and speed) 
+- have an overview of the current speed and the distance they travelled during the
+- notify the next stop
+- look at the bus line and all the stops for the line
+- get notified if a passenger requested a stop
+- park the vehicle
+- use speed limiter 
+- use cruise control
+
+Please refer to the documentation below for more details about these different features
+***
 
 ### Limit speed
 

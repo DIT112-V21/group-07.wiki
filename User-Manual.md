@@ -82,5 +82,5 @@ Pressing the "STOP LIST" button will display all the stops for that line.
 
 When the line arrives at its end of line, the driver is notified and invited to press the "Next stop" button to reverse the line and continue on the opposite direction. 
 
-Please refer to the video below for an example. 
+Please refer to [this video](https://youtu.be/T48hbsV32c0) for a live example. 
 

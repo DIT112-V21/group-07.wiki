@@ -123,5 +123,5 @@ The vehicle will perform an emergency brake when an obstacle is detected within 
 - 70 cm (obstacle detected in front of vehicle)
 - 50 cm (obstacle detected behind vehicle)
 
-The driver will be able to move in the opposite direction, if the obstacle is still detected after an emergency brake.
+If the obstacle is still detected after an emergency brake, the driver will be able to move in the opposite direction.
 ***

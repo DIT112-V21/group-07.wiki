@@ -2,6 +2,7 @@
 - [User type selection](https://github.com/DIT112-V21/group-07/wiki/User-Manual#user-type-selection)
 - [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-login-page)
 - [Driver's Dashboard](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-dashboard)
+  - [Video feed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#video-feed)
   - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
   - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
   - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
@@ -46,6 +47,14 @@ Here they can:
 - use the camera allowing to steer the vehicle remotely 
 
 Please refer to the documentation below for more details about these different features
+***
+### Video feed
+![Camera view](https://zupimages.net/up/21/21/d4st.png)
+
+Once you proceed to the driver's dashboard, the camera feed will be automatically turned on and view a live stream of the front view. 
+
+**Note**: Max resolution is 640x480@30fps. 
+
 ***
 
 ### Limit speed

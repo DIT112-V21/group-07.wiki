@@ -11,12 +11,14 @@ Please refer to the [user manual](https://github.com/DIT112-V21/group-07/wiki/Us
 **NOTE:** Additional features might be added to the project/smart-car during the progress. Modification in documentation and Github, in general, will be fulfilled.
 ## Milestones
 * [Driver Assistance](https://github.com/DIT112-V21/group-07/milestone/1)
-* [Driver Functionalities](https://github.com/DIT112-V21/group-07/milestone/7)
-* [Passenger Functionalities](https://github.com/DIT112-V21/group-07/milestone/6)
-* [Video Stream](https://github.com/DIT112-V21/group-07/milestone/8)
-* [MQTT](https://github.com/DIT112-V21/group-07/milestone/10)
-* [Continuous Integration](https://github.com/DIT112-V21/group-07/milestone/5)
-* [Vehicle Maneuver & Speed](https://github.com/DIT112-V21/group-07/milestone/3)
+* [Driver Assistance](https://github.com/DIT112-V21/group-07/wiki/Driver-Assistance)
+* [Driver Functionalities](https://github.com/DIT112-V21/group-07/wiki/Driver-Functionalities)
+* [Passenger Functionalities](https://github.com/DIT112-V21/group-07/wiki/Passenger-Functionalities)
+* [Video Stream](https://github.com/DIT112-V21/group-07/wiki/Video-Stream)
+* [Mqtt Connectivity](https://github.com/DIT112-V21/group-07/wiki/MQTT)
+* [Continuous Integration](https://github.com/DIT112-V21/group-07/wiki/Continuous-Integration)
+* [Vehicle maneuver & speed](https://github.com/DIT112-V21/group-07/wiki/Vehicle-maneuver-&-speed)
+* [Project Management & Documentation](https://github.com/DIT112-V21/group-07/wiki/Project-Management-&-Documentation)
 ***
 **NOTE:** More additional resources during the progress will be added once we know them. 💯 
 ***

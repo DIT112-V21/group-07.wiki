@@ -111,9 +111,17 @@ The vehicle will avoid obstacles coming from the sides by turning to the opposit
 
 ### Slow down smoothly
 
-The vehicle’s speed will decrease comfortably when approaching an obstacle (within 250cm in the emulator). The vehicle will reach a full stop if there is no input from the driver, to avoid collision.
+The vehicle’s speed will decrease comfortably when approaching an obstacle (within 250cm in the emulator). The vehicle will perform an [emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake) if there is no input from the driver, to avoid collision.
 ***
 
 ### Emergency brake
+
+An emergency brake consists of an immediate stop of the vehicle’s movements.
+
+The vehicle will perform an emergency brake when an obstacle is detected within (in the emulator):
+- 70 cm (obstacle detected in front of vehicle)
+- 50 cm (obstacle detected behind vehicle)
+
+The driver will be able to move in the opposite direction, if the obstacle is still detected after an emergency brake.
 
 ***

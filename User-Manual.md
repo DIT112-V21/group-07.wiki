@@ -105,7 +105,7 @@ The vehicle avoids obstacles directly in front of it by [slowing down](https://g
 
 The vehicle avoids obstacles directly behind it by performing an [emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake).
 
-The vehicle avoids obstacles coming from the sides by turning to the opposite direction until the side sensors do not detect anything.
+The vehicle avoids obstacles coming from the sides by turning to the opposite direction until the side sensors do not detect anything:
 
 ![Side avoidance](https://zupimages.net/up/21/21/y5g3.png)
 ***

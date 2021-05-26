@@ -7,7 +7,9 @@
   - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
   - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
 - [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
+  - [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance)
   - [Slow down smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)
+  - [Emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake)
 
 ## User type selection
 
@@ -91,7 +93,27 @@ Please refer to [this video](https://youtu.be/uvOtUZEdgik) for a live example.
 
 ## Vehicle automated behaviour
 
+### Obstacle avoidance
+
+The vehicle is equipped with 5 distance sensors:
+
+![5 distance sensors](https://zupimages.net/up/21/21/4lkr.png)
+
+The front and back sensors are parallel to the longitudinal axis of the vehicle. The side sensors are orthogonal to the longitudinal axis of the vehicle. Due to the way the sensors are placed, the vehicle might not detect obstacles at “dead” angles.
+ 
+The vehicle will avoid obstacles directly in front of it by [slowing down](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)  and/or performing an [emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake).
+
+The vehicle will avoid obstacles coming from the sides by turning to the opposite direction until the side sensors do not detect anything.
+
+![Side avoidance](https://zupimages.net/up/21/21/y5g3.png)
+
+***
+
 ### Slow down smoothly
 
 The vehicle’s speed will decrease comfortably when approaching an obstacle (within 250cm in the emulator). The vehicle will reach a full stop if there is no input from the driver, to avoid collision.
+***
+
+### Emergency brake
+
 ***

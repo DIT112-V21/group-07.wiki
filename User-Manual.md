@@ -101,12 +101,13 @@ The vehicle is equipped with 5 distance sensors:
 
 The front and back sensors are parallel to the longitudinal axis of the vehicle. The side sensors are orthogonal to the longitudinal axis of the vehicle. Due to the way the sensors are placed, the vehicle might not detect obstacles at “dead” angles.
  
-The vehicle will avoid obstacles directly in front of it by [slowing down](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)  and/or performing an [emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake).
+The vehicle avoids obstacles directly in front of it by [slowing down](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly) or performing an [emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake).
 
-The vehicle will avoid obstacles coming from the sides by turning to the opposite direction until the side sensors do not detect anything.
+The vehicle avoids obstacles directly behind it by performing an [emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake).
+
+The vehicle avoids obstacles coming from the sides by turning to the opposite direction until the side sensors do not detect anything.
 
 ![Side avoidance](https://zupimages.net/up/21/21/y5g3.png)
-
 ***
 
 ### Slow down smoothly
@@ -123,5 +124,4 @@ The vehicle will perform an emergency brake when an obstacle is detected within 
 - 50 cm (obstacle detected behind vehicle)
 
 The driver will be able to move in the opposite direction, if the obstacle is still detected after an emergency brake.
-
 ***

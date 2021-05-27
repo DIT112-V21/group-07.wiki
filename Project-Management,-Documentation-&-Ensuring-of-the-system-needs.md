@@ -11,6 +11,8 @@ Finalize the project by reviewing and modifying readMe, feature specifications/d
 6. All the tasks shall have a description.
 7. The project shall have a demo video which will be published on Youtube and show all the project features as well as the what, why, and how. 
 8. The project shall have a "user manual" for the "end-user" and "get started" for the developers.
+9. The entire system shall be reviewed to ensure it is bug-free.
+10. The entire system shall be tested to fulfill the final project delivery.
 ***
-NOTE: This milestone is a part of the project repository and it should not be considered as a feature in the project's software.
+NOTE: This milestone is a part of the project repository and should not be considered as a feature in the project's software.
 ***

@@ -113,7 +113,7 @@ Displays the distance traveled for this strip.
 The distance is reinitialised when reconnecting to the driver profile. 
 
 ***
-#### Bus line information
+### Bus line information
 
 ![Bus line info bar](https://zupimages.net/up/21/21/f50l.png)
 

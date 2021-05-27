@@ -1,19 +1,19 @@
 # User Manual Index
-- [As a Driver]()
+- [As a Driver](https://github.com/DIT112-V21/group-07/wiki/User-Manual#as-a-driver)
   - [User type selection](https://github.com/DIT112-V21/group-07/wiki/User-Manual#user-type-selection)
   - [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-login-page)
   - [Driver's Dashboard](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-dashboard)
     - [Video feed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#video-feed)
-    - [Control Panel]()
+    - [Control Panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#control-panel)
       - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
       - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
       - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
-      - [Brake]()
-      - [Park]()
-    - [Information Panel]()
-      - [Stop & assistance]()
-      - [Speed]()
-      - [Traveled Distance]()
+      - [Brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#brake)
+      - [Park](https://github.com/DIT112-V21/group-07/wiki/User-Manual#park)
+    - [Information Panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#information-panel)
+      - [Stop & assistance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#stop--assistance-requested)
+      - [Speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#speed)
+      - [Distance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#distance)
     - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
 - [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
   - [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance)
@@ -93,7 +93,7 @@ Press this button to stop the vehicle.
 When this button is activated, the vehicle is prevented to move, despite any other instructions. 
 
 ***
-#### Information panel
+### Information panel
 ![Information panel](https://zupimages.net/up/21/21/sfbw.png)
 #### Stop / Assistance requested
 

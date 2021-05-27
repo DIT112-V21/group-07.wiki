@@ -17,7 +17,7 @@
 ## As a driver
 ![Driver's interfaces](https://zupimages.net/up/21/21/j4bf.jpg)
 
-#### User type selection
+### User type selection
 
 On this page, the user is invited to select the type of user they are:
  - a driver working for the transportation company
@@ -25,12 +25,12 @@ On this page, the user is invited to select the type of user they are:
 
 Choosing one type of user will redirect them towards the corresponding interface
 
-#### Driver's login page
+### Driver's login page
 
 When choosing the driver profile, users will be invited to enter their credentials provided by the company. 
 Only registered username and password allows a driver to access the dashboard.
 
-#### Driver's dashboard
+### Driver's dashboard
 
 After login in, the drivers gets access to the dashboard.
 Here they can:
@@ -46,8 +46,8 @@ Here they can:
 
 Please refer to the documentation below for more details about these different features
 ***
-### Video feed
-![Camera view](https://zupimages.net/up/21/21/d4st.png)
+#### Video feed
+![Camera view](https://zupimages.net/up/21/21/ymg1.png)
 
 Once you proceed to the driver's dashboard, the camera feed will be automatically turned on and view a live stream of the front view. 
 
@@ -55,7 +55,11 @@ Once you proceed to the driver's dashboard, the camera feed will be automaticall
 
 ***
 
-### Limit speed
+#### Control panel
+
+![Control Panel](https://zupimages.net/up/21/21/l412.png)
+
+#### Limit speed
 
 ![Limit speed button](https://zupimages.net/up/21/21/0l28.png)
 
@@ -73,7 +77,7 @@ Press the button shown above to enable cruise control. The vehicle will maintain
 To disable cruise control, simply press the button again. The thumbstick functions will go back to speed and steering control.
 ***
 
-### Next stop button
+##### Next stop button
 
 ![Next stop button](https://zupimages.net/up/21/21/vwd0.png)
 
@@ -81,7 +85,13 @@ Press the next stop button has two purposes
 - display the next stop to the driver
 - send the next stop to the passenger following that bus line
 
-### Bus line information
+##### Stop / Assistance requested
+
+
+
+
+
+#### Bus line information
 
 ![Bus line info bar](https://zupimages.net/up/21/21/f50l.png)
 

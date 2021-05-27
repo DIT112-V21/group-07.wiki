@@ -25,8 +25,7 @@ Choosing one type of user will redirect them towards the corresponding interface
 
 ## Driver's login page
 
-![Driver's login page]
-(https://media.giphy.com/media/WoF3yfYupTt8mHc7va/giphy.gif)
+![Driver's login page](https://media.giphy.com/media/WoF3yfYupTt8mHc7va/giphy.gif)
 (https://zupimages.net/up/21/21/jb5h.png)
 
 When choosing the driver profile, users will be invited to enter their credentials provided by the company. 

@@ -68,7 +68,7 @@ Drag the seek bar to set a speed limit for the vehicle. The thumbstick sensibili
 **Note**: when the seek bar is set to 0, the vehicle will be prevented from moving.
 ***
 
-### Cruise control
+##### Cruise control
 
 ![Cruise control button](https://zupimages.net/up/21/21/dt70.png)
 
@@ -84,13 +84,15 @@ To disable cruise control, simply press the button again. The thumbstick functio
 Press the next stop button has two purposes
 - display the next stop to the driver
 - send the next stop to the passenger following that bus line
-
+***
 ##### Stop / Assistance requested
 
+![Stop or assistance requested](https://zupimages.net/up/21/21/o3ph.png)
 
-
-
-
+These pictures signal the driver that a stop has been requested and that the person who requested it has a special need for accessibility.
+The driver can for instance wait longer before closing the door. 
+This is activated from the [passenger dashboard]() 
+***
 #### Bus line information
 
 ![Bus line info bar](https://zupimages.net/up/21/21/f50l.png)

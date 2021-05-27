@@ -9,4 +9,4 @@
   * [Mqtt Connectivity](https://github.com/DIT112-V21/group-07/wiki/Mqtt-Connectivity)
   * [Continuous Integration](https://github.com/DIT112-V21/group-07/wiki/Continuous-Integration)
   * [Vehicle maneuver & speed](https://github.com/DIT112-V21/group-07/wiki/Vehicle-maneuver-&-speed)
-  * [Project Management, Documentation & Ensuring of the system needs](https://github.com/DIT112-V21/group-07/wiki/Project-Management-&-Documentation)
+  * [Project Management & Documentation](https://github.com/DIT112-V21/group-07/wiki/Project-Management-&-Documentation)

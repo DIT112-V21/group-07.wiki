@@ -4,14 +4,21 @@
   - [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-login-page)
   - [Driver's Dashboard](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-dashboard)
     - [Video feed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#video-feed)
-    - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
-    - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
-    - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
+    - [Control Panel]()
+      - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
+      - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
+      - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
+      - [Brake]()
+      - [Park]()
+    - [Information Panel]()
+      - [Stop & assistance]()
+      - [Speed]()
+      - [Traveled Distance]()
     - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
-  - [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
-    - [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance)
-    - [Slow down smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)
-    - [Emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake)
+- [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
+  - [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance)
+  - [Slow down smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)
+  - [Emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake)
 
 
 ## As a driver
@@ -57,41 +64,54 @@ Once you proceed to the driver's dashboard, the camera feed will be automaticall
 
 #### Control panel
 
-![Control Panel](https://zupimages.net/up/21/21/l412.png)
+![Control buttons](https://zupimages.net/up/21/21/m8g3.png)
 
-#### Limit speed
-
-![Limit speed button](https://zupimages.net/up/21/21/0l28.png)
-
-Drag the seek bar to set a speed limit for the vehicle. The thumbstick sensibility related to speed control will adjust accordingly.
-
-**Note**: when the seek bar is set to 0, the vehicle will be prevented from moving.
-***
-
-##### Cruise control
-
-![Cruise control button](https://zupimages.net/up/21/21/dt70.png)
+#### Cruise control
 
 Press the button shown above to enable cruise control. The vehicle will maintain the speed specified in the seek bar, and the thumbstick will function only for steering.
 
 To disable cruise control, simply press the button again. The thumbstick functions will go back to speed and steering control.
-***
 
-##### Next stop button
+#### Limit speed
 
-![Next stop button](https://zupimages.net/up/21/21/vwd0.png)
+Drag the seek bar to set a speed limit for the vehicle. The thumbstick sensibility related to speed control will adjust accordingly.
 
-Press the next stop button has two purposes
+> **Note**: when the seek bar is set to 0, the vehicle will be prevented from moving.
+
+#### Next stop button
+
+Pressing the next stop button has two purposes
 - display the next stop to the driver
 - send the next stop to the passenger following that bus line
+
+#### Brake
+
+Press this button to stop the vehicle.
+
+#### Park
+
+When this button is activated, the vehicle is prevented to move, despite any other instructions. 
+
 ***
-##### Stop / Assistance requested
+#### Information panel
+![Information panel](https://zupimages.net/up/21/21/sfbw.png)
+#### Stop / Assistance requested
 
 ![Stop or assistance requested](https://zupimages.net/up/21/21/o3ph.png)
 
 These pictures signal the driver that a stop has been requested and that the person who requested it has a special need for accessibility.
 The driver can for instance wait longer before closing the door. 
 This is activated from the [passenger dashboard]() 
+
+#### Speed
+
+Displays the current speed of the vehicle.
+
+#### Distance
+
+Displays the distance traveled for this strip.
+The distance is reinitialised when reconnecting to the driver profile. 
+
 ***
 #### Bus line information
 
@@ -112,7 +132,7 @@ Please refer to [this video](https://youtu.be/uvOtUZEdgik) for a live example.
 
 ## Vehicle automated behaviour
 
-### Obstacle avoidance
+#### Obstacle avoidance
 
 The vehicle is equipped with 5 distance sensors:
 
@@ -127,12 +147,10 @@ The vehicle avoids obstacles directly behind it by performing an [emergency brak
 The vehicle avoids obstacles coming from the sides by turning to the opposite direction until the side sensors do not detect anything:
 
 ![Side avoidance](https://zupimages.net/up/21/21/y5g3.png)
-***
 
-### Slow down smoothly
+#### Slow down smoothly
 
 The vehicle’s speed will decrease comfortably when approaching an obstacle (within 250cm in the emulator). The vehicle will perform an [emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake) if there is no input from the driver, to avoid collision.
-***
 
 ### Emergency brake
 

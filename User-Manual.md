@@ -1,38 +1,36 @@
 # User Manual Index
-- [User type selection](https://github.com/DIT112-V21/group-07/wiki/User-Manual#user-type-selection)
-- [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-login-page)
-- [Driver's Dashboard](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-dashboard)
-  - [Video feed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#video-feed)
-  - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
-  - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
-  - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
-  - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
-- [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
-  - [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance)
-  - [Slow down smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)
-  - [Emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake)
+- [As a Driver]()
+  - [User type selection](https://github.com/DIT112-V21/group-07/wiki/User-Manual#user-type-selection)
+  - [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-login-page)
+  - [Driver's Dashboard](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-dashboard)
+    - [Video feed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#video-feed)
+    - [Limit speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#limit-speed)
+    - [Cruise control](https://github.com/DIT112-V21/group-07/wiki/User-Manual#cruise-control)
+    - [Next stop](https://github.com/DIT112-V21/group-07/wiki/User-Manual#next-stop-button)
+    - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
+  - [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
+    - [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance)
+    - [Slow down smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)
+    - [Emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake)
 
-## User type selection
 
-![Interface for selecting the type of user](https://zupimages.net/up/21/21/w6b2.png)
+## As a driver
+![Driver's interfaces](https://zupimages.net/up/21/21/j4bf.jpg)
+
+#### User type selection
 
 On this page, the user is invited to select the type of user they are:
  - a driver working for the transportation company
  - a passenger taking the bus
 
 Choosing one type of user will redirect them towards the corresponding interface
-***
 
-## Driver's login page
-
-![Driver's login page](https://zupimages.net/up/21/21/jb5h.png)
+#### Driver's login page
 
 When choosing the driver profile, users will be invited to enter their credentials provided by the company. 
 Only registered username and password allows a driver to access the dashboard.
-***
-## Driver's dashboard
 
-![Driver's dashboard](https://zupimages.net/up/21/21/d4st.png)
+#### Driver's dashboard
 
 After login in, the drivers gets access to the dashboard.
 Here they can:

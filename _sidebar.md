@@ -17,3 +17,4 @@
   * [Vehicle maneuver & speed](https://github.com/DIT112-V21/group-07/wiki/Vehicle-maneuver-&-speed)
   * [Project Management, Documentation & Ensuring of the system needs](https://github.com/DIT112-V21/group-07/wiki/Project-Management,-Documentation-&-Ensuring-of-the-system-needs)
 * [Credits](https://github.com/DIT112-V21/group-07/wiki/Credits)
+* [License](https://github.com/DIT112-V21/group-07/wiki/License)

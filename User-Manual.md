@@ -15,11 +15,14 @@
       - [Speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#speed)
       - [Distance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#distance)
     - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
+- [Connectivity]((https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity)
+  - [MQTT](https://github.com/DIT112-V21/group-07/wiki/User-Manual#mqtt)
+  - [Connectivity loss](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity-loss)
 - [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
   - [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance)
   - [Slow down smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)
   - [Emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake)
-  - [Connectivity loss](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity-loss)
+  
 
 
 ## As a driver

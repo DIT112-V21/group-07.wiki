@@ -1,4 +1,6 @@
 # User Manual Index
+- [User Installation instructions](https://github.com/DIT112-V21/group-07/wiki/User-installation)
+***
 - [As a Driver](https://github.com/DIT112-V21/group-07/wiki/User-Manual#as-a-driver)
   - [User type selection](https://github.com/DIT112-V21/group-07/wiki/User-Manual#user-type-selection)
   - [Driver's login page](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-login-page)

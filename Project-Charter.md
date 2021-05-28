@@ -38,12 +38,12 @@ Please refer to the [Milestones' page](https://github.com/DIT112-V21/group-07/mi
 From 22/03/2021 to 6/06/2021
 
 ## Project Team Members
-- Christopher Axt
-- Bassam Eldesouki
-- Ediz Genc
-- Gianmarco Iachella
-- Alexandre Rancati-Palmer
-- Julia Van Kirk
+* [Bassam Eldesouki](https://github.com/bassamEldesouki)
+* [Ediz Genc](https://github.com/edizgenc2021)
+* [Christopher Axt](https://github.com/gusaxtcha)
+* [Gianmarco Iachella](https://github.com/iachella)
+* [Julia Van Kirk](https://github.com/juliavankirk)
+* [Alexandre Rancati-Palmer](https://github.com/alrapal)
 
 ***
 # Scope Statement:
@@ -63,9 +63,9 @@ From 22/03/2021 to 6/06/2021
 
 - The SmartCar will be emulated through the SMCE emulator (no physical car, emulator limitations).
 - The SmartCar in the emulator cannot be modified with other components than the one supported by the emulator.
-- The back end development is using the SmartCar library.
+- The back-end development is using the SmartCar library.
 - Code sketches in c++ (language used by the SmartCar library). 
-- The communication between the application and the SmartCar have to use a MQTT protocol
+- The communication between the application and the SmartCar have to use an MQTT protocol
 - Use GitHub as the development platform 
 - Use GitHub’s features for documentation
 
@@ -74,4 +74,4 @@ From 22/03/2021 to 6/06/2021
 - User has an android device
 - User is technologically proficient enough to use app functionalities (e.g., login)
 - User understands English (for the manual and the app) 
-- The SmartCar in the emulator is behaving like a real SmartCar beside the documented differences (physics and gyroscope for instance)
+- The SmartCar in the emulator is behaving like a real SmartCar besides the documented differences (physics and gyroscope for instance)

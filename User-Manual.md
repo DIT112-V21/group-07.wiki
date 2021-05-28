@@ -144,7 +144,7 @@ When a client disconnects from the server a “disconnect” message is sent to 
 
 ### Connectivity loss
 
-The [MQTT] (https://github.com/DIT112-V21/group-07/wiki/User-Manual#mqtt) connection includes a feature “Last will and testament” 
+The [MQTT](https://github.com/DIT112-V21/group-07/wiki/User-Manual#MQTT) connection includes a feature “Last will and testament” 
 When a connection to the broker is established, the last will message is set by the client.
 If the client disconnects from the broker ungracefully (without sending a disconnect message), the broker will then send the last will and testament message to all clients subscribed to that topic.
 

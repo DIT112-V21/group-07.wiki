@@ -45,7 +45,7 @@ You should be able to see the application running.
 ***
 
 
-## Run the emulator
+# Run the emulator
 ### Step 1
 Run SMCE application and click on start fresh.
 

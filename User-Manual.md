@@ -173,6 +173,6 @@ Using this feature we are able to recognize when the Pathfinder application has 
 
 When this message is received the vehicle will enter a safe mode which will perform a “pulling over” maneuver which will move the vehicle over to the right hand side of the road, once this is completed the vehicle will enter a “parked” mode until the application has reestablished it’s connection.
 
-While performing this maneuver features such as [Slowdown smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly), [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance) and [Emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake) are all used to ensure the vehicle performs this maneuver safely.
+While performing this maneuver features such as [Slow down smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly), [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance) and [Emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake) are all used to ensure the vehicle performs this maneuver safely.
 
 ***

@@ -8,8 +8,8 @@ To be able to run the application and operate in a virtual environment you need 
 - [Android Studio](https://developer.android.com/studio/install)
 ***
 To be able to run the application on SMCE please refer to the following steps;
-- []()
-- []()
+- [Clone & install dependencies](https://github.com/DIT112-V21/group-07/wiki/User-installation#clone--install-dependencies)
+- [Run the emulator](https://github.com/DIT112-V21/group-07/wiki/User-installation#run-the-emulator)
 ***
 ## Clone & install dependencies
 ### Step 1

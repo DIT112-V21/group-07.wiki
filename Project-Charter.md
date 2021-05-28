@@ -1,10 +1,10 @@
-# Generalities:
-## Project Description:
+## Generalities:
+### Project Description:
 
-The purpose of the PathFinder smart vehicle is to offer to public transportation companies and their client a digitalised experience. We aim to do so by offering:
+The purpose of the PathFinder smart vehicle is to offer to public transportation companies and their client a digitalized experience. We aim to do so by offering:
 - to drivers:
   - the possibility to control the vehicle from their phone and remotely 
-  - driving assitance features through sensors
+  - driving assistance features through sensors
 - to passengers:
   -  interaction with the bus directly through their phone. 
 
@@ -12,7 +12,7 @@ Sensors assist to detect nearby vehicles/obstacles to prevent a collision. The a
 
 ## Project Goals:
 
-To deliver a software that allows the user (driver or passenger) to interact with the vehicle via an application. The vehicle will interact with the environment and be able to follow manual and automatic instructions.
+To deliver software that allows the user (driver or passenger) to interact with the vehicle via an application. The vehicle will interact with the environment and be able to follow manual and automatic instructions.
 
 ## Project Objectives:
 - Decrease the likelihood of accidents involving the vehicle by developing smart driving features

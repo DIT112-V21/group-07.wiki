@@ -49,7 +49,7 @@ You should be able to see the application running.
 ### Step 1
 Run SMCE application and click on start fresh.
 
-![Start](https://i.postimg.cc/YqCWBpNb/sketch1.jpg)
+![Start](https://i.postimg.cc/pdLG99F4/sketch1.jpg)
 ***
 ### Step 2
 Click the plus "+" sign and then open the directory by clicking "add new".

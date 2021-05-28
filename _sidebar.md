@@ -5,7 +5,7 @@
 * [Developer installation & setup guidance](https://github.com/DIT112-V21/group-07/wiki/Developer-Installation)
   * [MacOS](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-MacOS)
   * [Windows](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Windows)
-* [Testing for Arduino](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-unit-testing)
+* [Unit Testing for Arduino](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-unit-testing)
 * [User Manual](https://github.com/DIT112-V21/group-07/wiki/User-Manual)
 * [Milestones details](https://github.com/DIT112-V21/group-07/wiki/Milestones)
   * [Driver Assistance](https://github.com/DIT112-V21/group-07/wiki/Driver-Assistance)

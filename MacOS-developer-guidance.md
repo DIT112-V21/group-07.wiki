@@ -37,10 +37,3 @@ Now we need to install the SMCE-Godot app, go to [this page](https://github.com/
 # Step 4: Contemplate success
 Now the MCE-Godot is ready to be launched from Launchpad, or from the Applications folder in Finder.
 Note: See this Apple support guide for troubleshooting developer identity barriers.
-
-*** 
-Now clone the Pathfinder repository by invoking the following command line
-
-```bash
-git clone git@github.com:DIT112-V21/group-07.git
-```

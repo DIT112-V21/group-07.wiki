@@ -19,8 +19,6 @@ Please refer to the [user manual](https://github.com/DIT112-V21/group-07/wiki/Us
 * [Vehicle maneuver & speed](https://github.com/DIT112-V21/group-07/wiki/Vehicle-maneuver-&-speed)
 * [Project Management, Documentation & Ensuring of the system needs](https://github.com/DIT112-V21/group-07/wiki/Project-Management,-Documentation-&-Ensuring-of-the-system-needs)
 ***
-**NOTE:** More additional resources during the progress will be added once we know them. 💯 
-***
 ## Documentation
 * [User manual](https://github.com/DIT112-V21/group-07/wiki/User-Manual)
 * [Project charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)

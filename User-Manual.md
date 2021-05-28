@@ -177,7 +177,7 @@ The vehicle avoids obstacles coming from the sides by turning to the opposite di
 
 The vehicle’s speed will decrease comfortably when approaching an obstacle (within 250cm in the emulator). The vehicle will perform an [emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake) if there is no input from the driver, to avoid collision.
 
-### Emergency brake
+#### Emergency brake
 
 An emergency brake consists of an immediate stop of the vehicle’s movements.
 

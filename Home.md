@@ -35,11 +35,3 @@ Please refer to the [user manual](https://github.com/DIT112-V21/group-07/wiki/Us
 * [Arduino Unit testing](https://www.arduino.cc/reference/en/libraries/aunit/)
    * [PlatformIO](https://docs.platformio.org/en/stable/plus/unit-testing.html#test-types)
 ***
-## Contributors
-* Alexandre Rancati-Palmer
-* Bassam Eldesouki
-* Christopher Axt
-* Ediz Genc
-* Gianmarco Iachella
-* Julia Van Kirk
-***

@@ -19,6 +19,7 @@
   - [Obstacle avoidance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#obstacle-avoidance)
   - [Slow down smoothly](https://github.com/DIT112-V21/group-07/wiki/User-Manual#slow-down-smoothly)
   - [Emergency brake](https://github.com/DIT112-V21/group-07/wiki/User-Manual#emergency-brake)
+  - [Connectivity loss](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity-loss)
 
 
 ## As a driver
@@ -161,4 +162,17 @@ The vehicle will perform an emergency brake when an obstacle is detected within 
 - 50 cm (obstacle detected behind vehicle)
 
 If the obstacle is still detected after an emergency brake, the driver will be able to move in the opposite direction.
+
+### Connectivity loss
+
+The [MQTT] (link to the MQTT description) connection includes a feature “Last will and testament” 
+When a connection to the broker is established, the last will message is set by the client.
+If the client disconnects from the broker ungracefully (without sending a disconnect message), the broker will then send the last will and testament message to all clients subscribed to that topic.
+
+Using this feature we are able to recognize when the Pathfinder application has disconnected and is unable to control the vehicle.
+
+When this message is received the vehicle will enter a safe mode which will perform a “pulling over” maneuver which will move the vehicle over to the right hand side of the road, once this is completed the vehicle will enter a “parked” mode until the application has reestablished it’s connection.
+
+While performing this maneuver features such as Slowdown smoothly (link there), Obstacle avoidance (link there) and Emergency brake (link there) are all used to ensure the vehicle performs this maneuver safely.
+
 ***

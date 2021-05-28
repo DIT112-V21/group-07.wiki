@@ -133,7 +133,7 @@ When the line arrives at its end of line, the driver is notified and invited to 
 
 Please refer to [this video](https://youtu.be/uvOtUZEdgik) for a live example. 
 ***
-***
+
 ## Connectivity 
 
 ### MQTT

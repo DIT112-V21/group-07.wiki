@@ -8,7 +8,7 @@ To be able to run the application and operate in a virtual environment you need 
 
 
 ### Testing developer guidance please go to this link.
-- [Testing](https://github.com/DIT112-V21/group-07/wiki/MacOS-developer-guidance)
+- [Testing](https://github.com/DIT112-V21/group-07/wiki/Testing-developer-guidance)
 
 ***
 

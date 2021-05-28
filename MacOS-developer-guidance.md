@@ -1,9 +1,4 @@
-To be able to run the application and operate in a virtual environment you need SMCE and Android Studio.
-
-***
-
-- [SMCE](https://github.com/ItJustWorksTM/smce-gd/wiki/MacOS-setup)
-- [Android Studio](https://developer.android.com/studio/install#mac)
+To be able to run the application and operate in a virtual environment you need [SMCE](https://github.com/DIT112-V21/group-07/wiki/Windows-developer-guidance#step-1-get-a-package-manager) and [Android Studio](https://developer.android.com/studio/install#mac).
 
 ***
 To be able to run the application on SMCE please refer to the following steps

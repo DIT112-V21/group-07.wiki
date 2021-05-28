@@ -28,6 +28,7 @@ Please refer to the [user manual](https://github.com/DIT112-V21/group-07/wiki/Us
 * [Arduino Wiki](https://www.arduino.cc/reference/en/)
 * [Smart-car Shield](https://github.com/platisd/smartcar_shield)
 * [Intro to unit testing workshop by Dimitrios Platis](https://github.com/platisd/intro-to-unit-testing-workshop)
+* [SMCE-gd](https://github.com/ItJustWorksTM/smce-gd)
 * [Reusable-Testable Arduino tutorial by Dimitrios Platis](https://github.com/platisd/reusable-testable-arduino-tutorial)
 * [C++ Wiki](https://en.cppreference.com/w/cpp)
 * [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)

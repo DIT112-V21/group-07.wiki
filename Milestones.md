@@ -1,4 +1,4 @@
-* [Project milestones](https://github.com/DIT112-V21/group-07/milestones)
+* [Project milestones](https://github.com/DIT112-V21/group-07/wiki/Milestones)
   * [Driver Assistance](https://github.com/DIT112-V21/group-07/wiki/Driver-Assistance)
   * [Driver Functionalities](https://github.com/DIT112-V21/group-07/wiki/Driver-Functionalities)
   * [Passenger Functionalities](https://github.com/DIT112-V21/group-07/wiki/Passenger-Functionalities)

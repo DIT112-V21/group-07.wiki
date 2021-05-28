@@ -1,14 +1,13 @@
 ***
-# **Welcome to the Pathfinder's Wiki**
+## Welcome to the Pathfinder's Wiki
 ***
 ## Introduction
-The purpose of the PathFinder smart vehicle is to offer to public transportation companies and their client a digitalized experience. We aim to do so by offering:
+The purpose of the PathFinder smart vehicle is to offer public transportation companies and their client a digitalized experience. We aim to do so by offering:
 - to drivers the possibility to control the vehicle from their phone and remotely 
 - to passenger's interaction with the bus directly through their phone. 
 
 Please refer to the [user manual](https://github.com/DIT112-V21/group-07/wiki/User-Manual) for a complete tutorial of the system
 ***
-**NOTE:** Additional features might be added to the project/smart-car during the progress. Modification in documentation and Github, in general, will be fulfilled.
 ## Milestones
 * [Driver Assistance](https://github.com/DIT112-V21/group-07/wiki/Driver-Assistance)
 * [Driver Functionalities](https://github.com/DIT112-V21/group-07/wiki/Driver-Functionalities)

@@ -2,10 +2,10 @@ To run the unit tests, we recommend downloading and installing the compatible ve
 ***
 Windows
 - [Cygwin](https://www.jetbrains.com/help/clion/quick-tutorial-on-configuring-clion-on-windows.html#Cygwin)
-- [Clion-IDE](https://www.jetbrains.com/clion/)
+- [Clion-IDE](https://www.jetbrains.com/clion/download/#section=windows)
 
 MacOS
-- [Clion-IDE](https://www.jetbrains.com/clion/)
+- [Clion-IDE](https://www.jetbrains.com/clion/download/#section=mac)
 ***
 ### Running unit tests
 

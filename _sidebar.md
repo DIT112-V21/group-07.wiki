@@ -7,7 +7,7 @@
   * [Windows](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Windows)
   * [Testing](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-unit-testing)
 * [User Manual](https://github.com/DIT112-V21/group-07/wiki/User-Manual)
-* [Milestones details](https://github.com/DIT112-V21/group-07/milestones)
+* [Milestones details](https://github.com/DIT112-V21/group-07/wiki/Milestones)
   * [Driver Assistance](https://github.com/DIT112-V21/group-07/wiki/Driver-Assistance)
   * [Driver Functionalities](https://github.com/DIT112-V21/group-07/wiki/Driver-Functionalities)
   * [Passenger Functionalities](https://github.com/DIT112-V21/group-07/wiki/Passenger-Functionalities)

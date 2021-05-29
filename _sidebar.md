@@ -1,3 +1,4 @@
+* [Home](https://github.com/DIT112-V21/group-07/wiki)
 ## Installation
 * [User installation & setup guidance](https://github.com/DIT112-V21/group-07/wiki/User-installation-&-setup-guidance)
 * [Developer installation & setup guidance](https://github.com/DIT112-V21/group-07/wiki/Developer-Installation)
@@ -10,7 +11,6 @@
 * [Testing for Android](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Android-testing)
 ***
 ## Project
-* [Home](https://github.com/DIT112-V21/group-07/wiki)
 * [Project Charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)
 * [Interface reflexion design](https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)
 * [Milestones details](https://github.com/DIT112-V21/group-07/wiki/Milestones)

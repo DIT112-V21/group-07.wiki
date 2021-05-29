@@ -143,7 +143,7 @@ Please refer to [this video](https://youtu.be/uvOtUZEdgik) for a live example.
 
 ***
 ## As a Passenger
-![Passenger screen](![Passenger Screen](![Passenger-Screen](https://user-images.githubusercontent.com/38304351/120075591-34eb4180-c0a2-11eb-9c4b-3f678efc9afd.png)))
+![Passenger Screen](https://user-images.githubusercontent.com/38304351/120075591-34eb4180-c0a2-11eb-9c4b-3f678efc9afd.png)
 
 ### User type selection
 

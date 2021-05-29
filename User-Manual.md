@@ -76,7 +76,12 @@ Once you proceed to the driver's dashboard, the camera feed will be automaticall
 
 Press the button shown above to enable cruise control. The vehicle will maintain the speed specified in the seek bar, and the thumbstick will function only for steering.
 
-To disable cruise control, simply press the button again. The thumbstick functions will go back to speed and steering control.
+Cruise control is disabled when:
+- The cruise control button is pressed again.
+- The brake button is pressed.
+- The emergency brake or slow down smoothly features are activated. 
+
+The thumbstick functions will go back to speed and steering control when cruise control is disabled.
 
 #### Limit speed
 

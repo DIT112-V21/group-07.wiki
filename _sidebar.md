@@ -7,7 +7,7 @@
 ***
 ## Guidance
 * [User Manual](https://github.com/DIT112-V21/group-07/wiki/User-Manual)
-* [Unit Testing for Arduino](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-unit-testing)
+* [Unit Testing for Arduino](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Arduino-unit-testing)
 * [Testing for Android](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Android-testing)
 ***
 ## Project

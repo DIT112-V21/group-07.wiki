@@ -17,8 +17,8 @@
       - [Speed](https://github.com/DIT112-V21/group-07/wiki/User-Manual#speed)
       - [Distance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#distance)
     - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
-- [Connectivity](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity)
 - [As a Passenger](https://github.com/DIT112-V21/group-07/wiki/User-Manual#as-a-passenger)
+- [Connectivity](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity)
   - [MQTT](https://github.com/DIT112-V21/group-07/wiki/User-Manual#mqtt)
   - [Connectivity loss](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity-loss)
 - [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
@@ -152,6 +152,20 @@ On this page, the user is invited to select the type of user they are:
  - a passenger taking the bus
 
 Choosing one type of user will redirect them towards the corresponding interface
+
+### Passenger dashboard
+
+Upon redirection, passengers gain access to their corresponding dashboard.
+
+Here they can:
+- View their bus route and its associated stops 
+- View which stop they approaching along their route
+- Request to stop the bus
+- Request for more amenities for better accessibility
+
+The bus route and its associated stops are fixed views on the screen, that is only initialized when a Driver is online. This functionality is communicated via MQTT.  The approaching stop view on the passenger dashboard is updated by the driver, which allows all passengers to gain a better idea of where they might be along the way.
+
+There are two buttons available on the passenger dashboard: one to request stops; another to request accessibility.  These buttons flash a sign when toggled on, both on the passenger and driver screens.  This is communicated from one process to another via MQTT, which provides a better user experience for both passengers and drivers in terms of communicating needs.
 
 ***
 ## Connectivity 

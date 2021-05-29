@@ -4,12 +4,10 @@
 * [Developer installation & setup guidance](https://github.com/DIT112-V21/group-07/wiki/Developer-Installation)
   * [MacOS](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-MacOS)
   * [Windows](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Windows)
-***
 ## Guidance
 * [User Manual](https://github.com/DIT112-V21/group-07/wiki/User-Manual)
 * [Unit Testing for Arduino](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Arduino-unit-testing)
 * [Testing for Android](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Android-testing)
-***
 ## Project
 * [Project Charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)
 * [Interface reflexion design](https://www.figma.com/file/PJevrYL9gbFVFapYn8qYeV/pathfinder?node-id=0%3A1)

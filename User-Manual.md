@@ -18,7 +18,7 @@
       - [Distance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#distance)
     - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
 - [As a Passenger](https://github.com/DIT112-V21/group-07/wiki/User-Manual#as-a-passenger)
- - [Driver's Dashboard](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-dashboard)
+ - [Passenger Dashboard](https://github.com/DIT112-V21/group-07/wiki/User-Manual#drivers-dashboard)
 - [Connectivity](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity)
   - [MQTT](https://github.com/DIT112-V21/group-07/wiki/User-Manual#mqtt)
   - [Connectivity loss](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity-loss)

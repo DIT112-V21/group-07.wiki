@@ -163,10 +163,13 @@ Here they can:
 - View which stop they approaching along their route
 - Request to stop the bus
 - Request for more amenities for better accessibility
+- Back button to return to the previous page
 
 The bus route and its associated stops are fixed views on the screen, that is only initialized when a Driver is online. This functionality is communicated via MQTT.  The approaching stop view on the passenger dashboard is updated by the driver, which allows all passengers to gain a better idea of where they might be along the way.
 
 There are two buttons available on the passenger dashboard: one to request stops; another to request accessibility.  These buttons flash a sign when toggled on, both on the passenger and driver screens.  This is communicated from one process to another via MQTT, which provides a better user experience for both passengers and drivers in terms of communicating needs.
+
+Finally, there is a back button provided to allow the user to return to the previous page as desired.
 
 ***
 ## Connectivity 

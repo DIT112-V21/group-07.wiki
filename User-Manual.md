@@ -18,6 +18,7 @@
       - [Distance](https://github.com/DIT112-V21/group-07/wiki/User-Manual#distance)
     - [Bus line panel](https://github.com/DIT112-V21/group-07/wiki/User-Manual#bus-line-information)
 - [Connectivity](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity)
+- [As a Passenger](https://github.com/DIT112-V21/group-07/wiki/User-Manual#as-a-passenger)
   - [MQTT](https://github.com/DIT112-V21/group-07/wiki/User-Manual#mqtt)
   - [Connectivity loss](https://github.com/DIT112-V21/group-07/wiki/User-Manual#connectivity-loss)
 - [Vehicle automated behaviour](https://github.com/DIT112-V21/group-07/wiki/User-Manual#vehicle-automated-behaviour)
@@ -139,8 +140,20 @@ Pressing the "STOP LIST" button will display all the stops for that line.
 When the line arrives at its end of line, the driver is notified and invited to press the "Next stop" button to reverse the line and continue on the opposite direction. 
 
 Please refer to [this video](https://youtu.be/uvOtUZEdgik) for a live example. 
-***
 
+***
+## As a Passenger
+![Passenger screen](![Passenger Screen](![Passenger-Screen](https://user-images.githubusercontent.com/38304351/120075591-34eb4180-c0a2-11eb-9c4b-3f678efc9afd.png)))
+
+### User type selection
+
+On this page, the user is invited to select the type of user they are:
+ - a driver working for the transportation company
+ - a passenger taking the bus
+
+Choosing one type of user will redirect them towards the corresponding interface
+
+***
 ## Connectivity 
 
 ### MQTT

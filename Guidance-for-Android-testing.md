@@ -38,7 +38,7 @@ If tests are of type Instrumented Testing, ensure you have at least an emulator 
 
 Right click on the class you want to run the tests for and press "Run ..."
 
-![Run the test](https://zupimages.net/up/21/21/811p.png)
+![Run the test](https://zupimages.net/up/21/21/km3l.png)
 ***
 
 ### Step 3: Result of the unit tests

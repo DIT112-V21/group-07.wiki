@@ -6,7 +6,7 @@
   * [Windows](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Windows)
 ## Guidance
 * [User Manual](https://github.com/DIT112-V21/group-07/wiki/User-Manual)
-* [Google unit testing](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Google-unit-testing)
+* [C++ unit tests for Arduino](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-C---unit-tests-for-Arduino)
 * [Testing for Android](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-Android-testing)
 ## Project
 * [Project Charter](https://github.com/DIT112-V21/group-07/wiki/Project-Charter)

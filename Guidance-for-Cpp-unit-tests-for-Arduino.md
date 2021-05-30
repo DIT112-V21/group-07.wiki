@@ -4,7 +4,7 @@ Windows
 - [Cygwin](https://www.jetbrains.com/help/clion/quick-tutorial-on-configuring-clion-on-windows.html#Cygwin)
 - [Clion-IDE](https://www.jetbrains.com/clion/download/#section=windows)
 
-MacOS
+macOS
 - [Clion-IDE](https://www.jetbrains.com/clion/download/#section=mac)
 ***
 ### Running unit tests

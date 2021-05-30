@@ -46,6 +46,7 @@ When choosing the driver profile, users will be invited to enter their credentia
 Only registered username and password allows a driver to access the dashboard.
 
 For test and demo purposes, please use one of the following credentials:
+
 Username / Password
 - Alex / 1234
 - Julia / 1234

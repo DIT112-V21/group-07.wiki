@@ -28,7 +28,7 @@ Unit tests and instrumented tests have their own separated repositories in Andro
 The repository framed in white contains all instrumented tests. It is recognisable thanks to the mention "(androidTest)" whereas the unit tests are contained in the repository in yellow with the mention "(test)".
 When creating a new test, you will be asked to choose in which repository you want to add that test. Your choice is based only on the type of test you created:
 Unit test (no need for the Android Environment) in the yellow repository and Instrumented tests (need for the Android Environment) in the white repository. 
-
+***
 ### Step 1: 
 Open the folder of your choice, based on what type of test you want to run.
 If tests are of type Instrumented Testing, ensure you have at least an emulator in your [AVD](https://developer.android.com/studio/run/managing-avds) or have an Android device connected to Android Studio. 

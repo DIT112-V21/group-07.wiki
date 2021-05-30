@@ -8,8 +8,8 @@ Please refer to the [Continuous Integration Milestone](https://github.com/DIT112
 The [Android Documentation](https://developer.android.com/training/testing/unit-testing) will provide you with the basics you need of you are new to testing on Android.    
 
 Currently, the tested classes are:
-- Instrumented testing : DriverLogin.java
-- Unit testing : BusLine.java
+- Instrumented testing : DriverLogin.java with DriverLoginTest.java
+- Unit testing : BusLine.java with BusLineTest.java
 
 Instrumented tests are currently based on the [Espresso library](https://developer.android.com/training/testing/espresso).
 Feel free to add more tests as the project grows, and keep in mind that your changes mind have an impact on the current implemented tests.

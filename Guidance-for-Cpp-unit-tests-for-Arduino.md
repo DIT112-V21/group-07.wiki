@@ -10,7 +10,7 @@ macOS
 ### Running unit tests
 
 ### Step 1: Choose CMakeList
-When you open the project on CLion, ensure of choosing CMakeList.txt in the main directory
+When you open the project on CLion, ensure of choosing CMakeList.txt in the main directory and run it by following arrows as in the image below.
 
 ![CMakeList](https://i.postimg.cc/k4WhM25k/test1.jpg)
 ***

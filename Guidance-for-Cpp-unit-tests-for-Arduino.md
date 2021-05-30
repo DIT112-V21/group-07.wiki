@@ -12,7 +12,7 @@ macOS
 ### Step 1: Choose CMakeList
 When you open the project on CLion, ensure of choosing CMakeList.txt in the main directory
 
-![CMakeList](https://i.postimg.cc/Wzzj1f1q/test1.jpg)
+![CMakeList](https://i.postimg.cc/k4WhM25k/test1.jpg)
 ***
 ### Step 2: Run the unit tests
 Choose the car_test.cpp class as below in the picture and press the run button.
